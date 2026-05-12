@@ -6,8 +6,9 @@ html.dark-mode, body.dark-mode {
   --color-text: #e8f0ec;          /* Light Sage White */
   --color-text-muted: #a3b899;    /* Muted Sage */
   --color-border: #1f372a;        /* Deep Forest Border */
+  --color-primary: #52b788;       /* Lighter vivid forest green for better visibility */
   --color-primary-dark: #ffffff;  /* High contrast headings */
-  --color-primary-light: #52b788; /* Lighter vivid forest green */
+  --color-primary-light: #74c69d; /* Even lighter forest green */
   --color-accent-light: #25332b;  /* Warm Dark Moss Green */
   
   --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.4);
@@ -70,7 +71,93 @@ html.dark-mode .event-timer, body.dark-mode .event-timer {
   background-color: #25332b;
 }
 
+html.dark-mode .countdown-box, body.dark-mode .countdown-box {
+  background-color: #25332b;
+}
+
 /* Feature border lines */
 html.dark-mode .card-features li, body.dark-mode .card-features li {
   border-bottom-color: #1f372a;
+}
+
+/* Footer dark mode to match header */
+html.dark-mode footer, body.dark-mode footer {
+  background-color: rgba(15, 30, 21, 0.9);
+  border-top-color: #1f372a;
+  color: #cbd5e1;
+}
+
+html.dark-mode .footer-brand-desc, body.dark-mode .footer-brand-desc {
+  color: var(--color-text-muted);
+}
+
+html.dark-mode .footer-link, body.dark-mode .footer-link {
+  color: var(--color-text-muted);
+}
+
+html.dark-mode .footer-link:hover, body.dark-mode .footer-link:hover {
+  color: var(--color-accent);
+}
+
+html.dark-mode .footer-bottom, body.dark-mode .footer-bottom {
+  color: var(--color-text-muted);
+}
+
+/* Page controls dark mode */
+html.dark-mode .page-controls .btn-icon, body.dark-mode .page-controls .btn-icon {
+  background-color: #0c1811;
+  border-color: #1f372a;
+  color: #a3b899;
+  font-size: 0.75rem;
+  width: 34px;
+  height: 34px;
+}
+
+/* Auth form elements dark mode */
+html.dark-mode .form-input, body.dark-mode .form-input {
+  background-color: #0c1811;
+  border-color: #1f372a;
+  color: var(--color-white);
+}
+
+html.dark-mode .btn-social, body.dark-mode .btn-social {
+  background-color: transparent;
+  border-color: #1f372a;
+  color: var(--color-white);
+}
+
+html.dark-mode .btn-social:hover, body.dark-mode .btn-social:hover {
+  background-color: #1a3024;
+  border-color: var(--color-primary-light);
+}
+
+/* Auth text colors dark mode */
+html.dark-mode .auth-subtitle, body.dark-mode .auth-subtitle {
+  color: #a3b899;
+}
+
+html.dark-mode .auth-divider, body.dark-mode .auth-divider {
+  color: #a3b899;
+}
+
+html.dark-mode .auth-footer, body.dark-mode .auth-footer {
+  color: #a3b899;
+}
+
+html.dark-mode .form-input::placeholder, body.dark-mode .form-input::placeholder {
+  color: #a3b899;
+  opacity: 0.7;
+}
+
+/* Auth logo and title dark mode fixes */
+html.dark-mode .auth-logo-text, body.dark-mode .auth-logo-text {
+  color: var(--color-white);
+}
+
+html.dark-mode .auth-title, body.dark-mode .auth-title {
+  color: var(--color-white);
+}
+
+html.dark-mode .form-label, body.dark-mode .form-label {
+  color: var(--color-white);
 }

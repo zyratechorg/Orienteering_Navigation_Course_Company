@@ -6,6 +6,9 @@
   <meta name="description" content="Browse our official wilderness services, rent Suunto sighting compasses, buy high-res topographic maps, or book custom land permit consultations.">
   <title>Our Services & Rentals | WildNav</title>
   
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  
   <!-- CSS Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/dark-mode.css">
@@ -32,6 +35,7 @@
           <li><a href="home2.html" class="nav-link">Home 2</a></li>
           <li><a href="about.html" class="nav-link">About Us</a></li>
           <li><a href="services.html" class="nav-link active">Services</a></li>
+          <li><a href="academy.html" class="nav-link">Academy</a></li>
           <li><a href="blog.html" class="nav-link">Blog</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
           
@@ -71,12 +75,27 @@
   </header>
 
   <main>
-    <!-- SECTION 1: CORE SERVICES SHOWCASE (3 Centered cards) -->
-    <section class="hero-section" style="min-height: auto; padding: 60px 5%;">
-      <div class="section-header" style="margin-bottom: 40px;">
+    <!-- SECTION 1: HERO SECTION (No cards) -->
+    <section class="hero-section" style="text-align: center;">
+      <div class="hero-container" style="display: flex; justify-content: center; align-items: center; text-align: center; width: 100%;">
+        <div class="hero-content" style="text-align: center; display: flex; flex-direction: column; align-items: center; margin: 0 auto; max-width: 800px;">
+          <span class="section-tag">Our Specialties</span>
+          <h1 class="hero-title">Professional <span>Backcountry Services</span></h1>
+          <p class="hero-desc" style="margin-left: auto; margin-right: auto;">We offer more than school programs. Discover our commercial cartographic consulting, search & rescue readiness programs, and custom event navigation course designs.</p>
+          <div class="hero-buttons" style="justify-content: center; width: 100%;">
+            <a href="#specialties" class="btn-primary" style="width: 180px; text-align: center; justify-content: center;">Explore Services</a>
+            <a href="contact.html" class="btn-secondary" style="width: 180px; text-align: center; justify-content: center;">Consult Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW SECTION: SPECIALTIES CARDS -->
+    <section id="specialties" style="padding: 80px 5%;">
+      <div class="section-header">
         <span class="section-tag">Our Specialties</span>
-        <h2 class="section-title">Professional Backcountry Services</h2>
-        <p class="section-desc">We offer more than school programs. Discover our commercial cartographic consulting, search & rescue readiness programs, and custom event navigation course designs.</p>
+        <h2 class="section-title">Specialized Cartographic & Training Solutions</h2>
+        <p class="section-desc">Our commercial backcountry solutions are custom designed for landowners, race directors, and safety teams.</p>
       </div>
 
       <div class="grid-3">
@@ -86,6 +105,7 @@
             <i class="fa-solid fa-map-location"></i>
           </div>
           <h3 class="card-title">Custom Cartography</h3>
+          <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=350" alt="Pinpoint-accurate topographical cartography" class="card-image">
           <p class="card-desc">Need a high-resolution, scale-exact topographical layout of your private forest or local park? Our engineering cartographers will map every contour and landmark with drone-assisted lidar.</p>
           <a href="contact.html" class="card-link">Request Sample <i class="fa-solid fa-chevron-right"></i></a>
         </div>
@@ -95,7 +115,8 @@
           <div class="card-icon-wrapper">
             <i class="fa-solid fa-person-running"></i>
           </div>
-          <h3 class="card-title">Race Event Course Design</h3>
+          <h3 class="card-title">Race Event Course </h3>
+          <img src="https://raceid.com/organizer/wp-content/uploads/2023/06/ramp.width-tough-viking-800x390.jpeg" alt="Trail runner navigating outdoor racing course path" class="card-image">
           <p class="card-desc">Hosting an adventure race or trail marathon? We map out high-integrity orienteering courses, set physical checkpoint coordinates, and configure RFID timing hardware.</p>
           <a href="contact.html" class="card-link">Consult Now <i class="fa-solid fa-chevron-right"></i></a>
         </div>
@@ -105,7 +126,8 @@
           <div class="card-icon-wrapper">
             <i class="fa-solid fa-shield-cat"></i>
           </div>
-          <h3 class="card-title">Search & Rescue Drills</h3>
+          <h3 class="card-title">Search & Rescue </h3>
+          <img src="https://images.unsplash.com/photo-1618083707368-b3823daa2726?auto=format&fit=crop&q=80&w=350" alt="Emergency responder training session in nature environment" class="card-image">
           <p class="card-desc">We provide challenging off-trail simulations and wilderness navigation tests for municipal search & rescue teams, firefighters, and forest warden candidates.</p>
           <a href="contact.html" class="card-link">Schedule Drill <i class="fa-solid fa-chevron-right"></i></a>
         </div>
@@ -152,7 +174,7 @@
           </div>
           <h3 class="card-title">Garmin InReach Mini SOS</h3>
           <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&q=80&w=350" alt="Garmin GPS displaying trail tracking data on device screen" class="card-image">
-          <p class="card-desc">Provides absolute satellite messaging, real-time tracking, and interactive SOS triggers even in cellular dead zones.</p>
+          <p class="card-desc">Provides absolute satellite messaging, real-time tracking, and interactive SOS triggers even in cellular dead zones level high timeever.</p>
           <div class="rental-price">$18 <span>/ day</span></div>
           <a href="contact.html" class="btn-primary">Reserve Item</a>
         </div>
@@ -174,6 +196,7 @@
             <i class="fa-solid fa-landmark-dome"></i>
           </div>
           <h3 class="card-title">BLM Group Access Filing</h3>
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=350" alt="BLM bureaucratic mountain land terrain" class="card-image">
           <p class="card-desc">We structure maps, safety contingencies, and environmental impact assessments to secure fast Bureau of Land Management (BLM) approvals.</p>
           <span class="permit-badge"><i class="fa-solid fa-check-double"></i> 99% Success Rate</span>
         </div>
@@ -184,7 +207,8 @@
             <i class="fa-solid fa-mountain"></i>
           </div>
           <h3 class="card-title">National Park Special Use</h3>
-          <p class="card-desc">Need authorization for film crews, research expeditions, or large-scale team retreats in National Parks? We handle the administrative overhead.</p>
+          <img src="https://images.unsplash.com/photo-1542224566-6e85f2e6772f?auto=format&fit=crop&q=80&w=350" alt="Scenic snow peak in National Park region" class="card-image">
+          <p class="card-desc">Need authorization for film crews, research expeditions, or large-scale team retreats in National Parks? We handle the administrative overhead forest.</p>
           <span class="permit-badge"><i class="fa-solid fa-check-double"></i> Multi-state network</span>
         </div>
 
@@ -194,7 +218,8 @@
             <i class="fa-solid fa-tree-city"></i>
           </div>
           <h3 class="card-title">Private Land Agreements</h3>
-          <p class="card-desc">We negotiate and draft clear navigational lease covenants with private forestry owners, allowing secure access for regional race events.</p>
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=350" alt="Lush green private woodland forest clearing" class="card-image">
+          <p class="card-desc">We negotiate and draft clear navigational lease covenants with private forestry owners, allowing secure access for regional race events orgenizatin.</p>
           <span class="permit-badge"><i class="fa-solid fa-file-contract"></i> Legal-risk mitigation</span>
         </div>
       </div>
@@ -208,13 +233,15 @@
       <div class="footer-brand">
         <a href="../index.html" class="logo-container" style="gap:8px;">
           <div class="logo-icon"></div>
-          <span class="logo-text" style="color:var(--color-white)">WildNav</span>
+          <span class="logo-text">WildNav</span>
         </a>
         <p class="footer-brand-desc">Equipping outdoor explorers and corporate teams with precision cartographic reading, navigation strategies, and elite gear resources.</p>
         <div class="footer-socials">
           <a href="#" class="btn-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
           <a href="#" class="btn-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-apple"></i></a>
+                    <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-x"></i></a>
+
         </div>
       </div>
 
@@ -240,27 +267,18 @@
         </ul>
       </div>
 
-      <!-- Column 3: Permits & Regulation -->
+      <!-- Column 3: Contact Info -->
       <div>
-        <h4 class="footer-topic-title">Access & Ethics</h4>
+        <h4 class="footer-topic-title">Contact Info</h4>
         <ul class="footer-links">
-          <li><a href="services.html" class="footer-link">National Forest Permits</a></li>
-          <li><a href="services.html" class="footer-link">Leave No Trace Training</a></li>
-          <li><a href="services.html" class="footer-link">BLM Group Access Rules</a></li>
-          <li><a href="services.html" class="footer-link">Trail Conservation Grants</a></li>
+          <li><a href="mailto:desk@wildnav.com" class="footer-link"><i class="fa-solid fa-envelope"></i> desk@wildnav.com</a></li>
+          <li><a href="tel:1-800-945-3628" class="footer-link"><i class="fa-solid fa-phone"></i> 1-800-WILD-NAV</a></li>
+          <li style="color: var(--color-text-muted); font-size: 0.9rem; margin-top: 8px; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-map-pin" style="color: var(--color-accent);"></i> 77 Pine Ridge Trail, Sisters, OR</li>
+          <li style="color: var(--color-text-muted); font-size: 0.9rem; margin-top: 8px; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-tower-broadcast" style="color: var(--color-accent);"></i> Emergency VHF: Ch 16</li>
         </ul>
       </div>
 
-      <!-- Column 4: Exploration Resources -->
-      <div>
-        <h4 class="footer-topic-title">Support Hub</h4>
-        <ul class="footer-links">
-          <li><a href="blog.html" class="footer-link">Navigation Blog & Tips</a></li>
-          <li><a href="contact.html" class="footer-link">Frequently Asked FAQ</a></li>
-          <li><a href="contact.html" class="footer-link">Contact Compass HQ</a></li>
-          <li><a href="coming-soon.html" class="footer-link">Academy Launches</a></li>
-        </ul>
-      </div>
+      
     </div>
 
     <!-- Bottom copyrights -->

@@ -6,6 +6,9 @@
   <meta name="description" content="Reach out to WildNav Navigation experts. Send course requests, register for orienteering events, or view physical coordinates.">
   <title>Contact Compass HQ | WildNav</title>
   
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  
   <!-- CSS Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/dark-mode.css">
@@ -32,6 +35,7 @@
           <li><a href="home2.html" class="nav-link">Home 2</a></li>
           <li><a href="about.html" class="nav-link">About Us</a></li>
           <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="academy.html" class="nav-link">Academy</a></li>
           <li><a href="blog.html" class="nav-link">Blog</a></li>
           <li><a href="contact.html" class="nav-link active">Contact</a></li>
           
@@ -71,12 +75,27 @@
   </header>
 
   <main>
-    <!-- SECTION 1: COMPASS HQ COORDINATES (HQ details - 3 Centered cards) -->
-    <section class="hero-section" style="min-height: auto; padding: 60px 5%;">
-      <div class="section-header" style="margin-bottom: 40px;">
-        <span class="section-tag">Find Us Worldwide</span>
-        <h2 class="section-title">Physical & Digital Coordinates</h2>
-        <p class="section-desc">Have questions regarding rentals, group workshops, or land permits? Reach our command desk via standard channels or drop by our rustic mountain training lodge.</p>
+    <!-- SECTION 1: HERO SECTION (No cards) -->
+    <section class="hero-section" style="text-align: center;">
+      <div class="hero-container" style="display: flex; justify-content: center; align-items: center; text-align: center; width: 100%;">
+        <div class="hero-content" style="text-align: center; display: flex; flex-direction: column; align-items: center; margin: 0 auto; max-width: 800px;">
+          <span class="section-tag">Find Us Worldwide</span>
+          <h1 class="hero-title">Physical & Digital <span>Coordinates</span></h1>
+          <p class="hero-desc" style="margin-left: auto; margin-right: auto;">Have questions regarding rentals, group workshops, or land permits? Reach our command desk via standard channels or drop by our rustic mountain training lodge.</p>
+          <div class="hero-buttons" style="justify-content: center; width: 100%;">
+            <a href="#coordinates" class="btn-primary" style="width: 180px; text-align: center; justify-content: center;">View Points</a>
+            <a href="#booking-form" class="btn-secondary" style="width: 180px; text-align: center; justify-content: center;">Book a Course</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW SECTION: COORDINATES CARDS -->
+    <section id="coordinates" style="padding: 80px 5%;">
+      <div class="section-header">
+        <span class="section-tag">Our Location</span>
+        <h2 class="section-title">Command Lodge & Digital Channels</h2>
+        <p class="section-desc">Locate our physical training facility or connect with our technical navigation teams online.</p>
       </div>
 
       <div class="grid-3">
@@ -108,6 +127,29 @@
           <h3 class="card-title">Digital Radio Desk</h3>
           <p class="card-desc" style="font-family: var(--font-heading); font-weight: 600; color: var(--color-accent);">desk@wildnav.com</p>
           <p class="card-desc">Our lead cartographers and course designers respond within 12 business hours.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: COMMAND HQ MAP -->
+    <section id="lodge-map" style="padding: 0 5% var(--spacing-lg) 5%;">
+      <div class="section-header">
+        <span class="section-tag">Terrain Satellite Coordinates</span>
+        <h2 class="section-title">Lodge Headquarters Terrain Map</h2>
+        <p class="section-desc">Interact with the topographic and terrain satellite feeds of our central Cascade Range facility.</p>
+      </div>
+
+      <div class="center-card" style="max-width: 1000px; margin: 0 auto; padding: 15px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+        <div style="width: 100%; height: 450px; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--color-border); position: relative;">
+          <iframe 
+            src="https://maps.google.com/maps?q=44.3121,-121.5542&t=p&z=13&ie=UTF8&iwloc=&output=embed" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
         </div>
       </div>
     </section>
@@ -246,13 +288,15 @@
       <div class="footer-brand">
         <a href="../index.html" class="logo-container" style="gap:8px;">
           <div class="logo-icon"></div>
-          <span class="logo-text" style="color:var(--color-white)">WildNav</span>
+          <span class="logo-text">WildNav</span>
         </a>
         <p class="footer-brand-desc">Equipping outdoor explorers and corporate teams with precision cartographic reading, navigation strategies, and elite gear resources.</p>
         <div class="footer-socials">
           <a href="#" class="btn-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
           <a href="#" class="btn-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-apple"></i></a>
+                    <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-x"></i></a>
+
         </div>
       </div>
 
@@ -278,27 +322,18 @@
         </ul>
       </div>
 
-      <!-- Column 3: Permits & Regulation -->
+      <!-- Column 3: Contact Info -->
       <div>
-        <h4 class="footer-topic-title">Access & Ethics</h4>
+        <h4 class="footer-topic-title">Contact Info</h4>
         <ul class="footer-links">
-          <li><a href="services.html" class="footer-link">National Forest Permits</a></li>
-          <li><a href="services.html" class="footer-link">Leave No Trace Training</a></li>
-          <li><a href="services.html" class="footer-link">BLM Group Access Rules</a></li>
-          <li><a href="services.html" class="footer-link">Trail Conservation Grants</a></li>
+          <li><a href="mailto:desk@wildnav.com" class="footer-link"><i class="fa-solid fa-envelope"></i> desk@wildnav.com</a></li>
+          <li><a href="tel:1-800-945-3628" class="footer-link"><i class="fa-solid fa-phone"></i> 1-800-WILD-NAV</a></li>
+          <li style="color: var(--color-text-muted); font-size: 0.9rem; margin-top: 8px; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-map-pin" style="color: var(--color-accent);"></i> 77 Pine Ridge Trail, Sisters, OR</li>
+          <li style="color: var(--color-text-muted); font-size: 0.9rem; margin-top: 8px; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-tower-broadcast" style="color: var(--color-accent);"></i> Emergency VHF: Ch 16</li>
         </ul>
       </div>
 
-      <!-- Column 4: Exploration Resources -->
-      <div>
-        <h4 class="footer-topic-title">Support Hub</h4>
-        <ul class="footer-links">
-          <li><a href="blog.html" class="footer-link">Navigation Blog & Tips</a></li>
-          <li><a href="contact.html" class="footer-link">Frequently Asked FAQ</a></li>
-          <li><a href="contact.html" class="footer-link">Contact Compass HQ</a></li>
-          <li><a href="coming-soon.html" class="footer-link">Academy Launches</a></li>
-        </ul>
-      </div>
+      
     </div>
 
     <!-- Bottom copyrights -->

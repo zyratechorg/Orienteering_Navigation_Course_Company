@@ -52,6 +52,11 @@ html[dir="rtl"] .form-input-wrapper .password-toggle {
   right: auto;
 }
 
+html[dir="rtl"] .page-controls {
+  left: 20px;
+  right: auto;
+}
+
 html[dir="rtl"] .auth-controls {
   left: 20px;
   right: auto;

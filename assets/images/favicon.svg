@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b4332" />
+      <stop offset="100%" stop-color="#d94e1f" />
+    </linearGradient>
+  </defs>
+  <!-- Outer Diamond -->
+  <polygon points="50,5 95,50 50,95 5,50" fill="url(#logoGrad)" />
+  <!-- Inner Compass Needle -->
+  <polygon points="50,30 58,50 50,70 42,50" fill="#ffffff" />
+</svg>
