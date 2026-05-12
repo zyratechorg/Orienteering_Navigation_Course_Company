@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentation | WildNav Web Template</title>
+  <style>
+    :root {
+      --color-primary: #1b4332;
+      --color-accent: #d94e1f;
+      --color-bg: #faf9f6;
+      --color-text: #1c2521;
+      --color-border: #e2e8f0;
+      --color-white: #ffffff;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: var(--color-primary);
+      color: var(--color-white);
+      padding: 40px 5%;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin: 10px 0 0 0;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    section {
+      background-color: var(--color-white);
+      padding: 30px;
+      border-radius: 12px;
+      border: 1px solid var(--color-border);
+      box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+      margin-bottom: 30px;
+    }
+    h2 {
+      color: var(--color-primary);
+      border-bottom: 2px solid var(--color-border);
+      padding-bottom: 10px;
+      margin-top: 0;
+    }
+    h3 {
+      color: var(--color-accent);
+    }
+    pre {
+      background-color: #0f1e15;
+      color: #e8f0ec;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-family: 'Consolas', Courier, monospace;
+      font-size: 0.95rem;
+    }
+    code {
+      font-family: 'Consolas', Courier, monospace;
+      background-color: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+    pre code {
+      background-color: transparent;
+      padding: 0;
+      border-radius: 0;
+      font-size: inherit;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #64748b;
+      border-top: 1px solid var(--color-border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>WildNav Web Template</h1>
+    <p>Complete Engineering, Customization, & Deployment Documentation</p>
+  </header>
+
+  <main>
+    <!-- Section 1 -->
+    <section>
+      <h2>1. Customizing the Color Scheme</h2>
+      <p>The entire template's color scheme is controlled via modern CSS Variables declared inside <code>assets/css/style.css</code>. To re-brand the theme, edit the values below:</p>
+      <pre><code>:root {
+  /* Change these hex codes to adjust the core theme */
+  --color-primary: #1b4332;       /* Deep Forest Green */
+  --color-primary-light: #2d6a4f; /* Medium Pine Green */
+  --color-accent: #d94e1f;        /* Orienteering Accent Orange */
+  --color-bg: #faf9f6;            /* Light Sand background */
+  --color-bg-card: #ffffff;       /* Pure white card backgrounds */
+}</code></pre>
+      <p>For the Dark Mode values, adjust the matching variables inside <code>assets/css/dark-mode.css</code>:</p>
+      <pre><code>html.dark-mode, body.dark-mode {
+  --color-bg: #0f1e15;            /* Deep Charcoal Spruce */
+  --color-bg-card: #15261d;       /* Green card backgrounds */
+  --color-text: #e8f0ec;          /* Sage White text */
+}</code></pre>
+    </section>
+
+    <!-- Section 2 -->
+    <section>
+      <h2>2. Responsive Header Grid System</h2>
+      <p>Our responsive header navigation rules are strictly engineered to follow modern fluid grids:</p>
+      <ul>
+        <li><strong>Mobile & Tablet (360px to 1023px)</strong>: The desktop layout hides. The header displays <code>logo-container</code> on the left and <code>hamburger</code> menu toggle on the right. Toggling open slides out a drawer containing all pages alongside the theme/direction switches.</li>
+        <li><strong>Desktop & Web View (1024px to 1440px+)</strong>: Hamburger toggle hides. The header displays the logo on the left, standard menu listings centered (Home, Home 2, About, Services, Blog, Contact), and utility widgets (RTL, Theme, Login button) on the right.</li>
+      </ul>
+    </section>
+
+    <!-- Section 3 -->
+    <section>
+      <h2>3. Active Interactive Modules</h2>
+      <h3>A. Diagnostic Pathfinder IQ Quiz</h3>
+      <p>Initiated inside <code>assets/js/main.js</code> under section 6. To add questions, modify the array schema:</p>
+      <pre><code>const quizQuestions = [
+  {
+    question: "Your custom question text goes here...",
+    options: [
+      { text: "Option A text", desc: "Short feedback review..." },
+      { text: "Option B text (Correct)", desc: "Feedback...", correct: true }
+    ]
+  }
+];</code></pre>
+
+      <h3>B. Dynamic Volume Price Calculator</h3>
+      <p>Computes discount thresholds (10% at 5+, 20% at 10+, and 30% at 20+) instantly as users adjust the slider. Uses slider targets <code>#group-size-slider</code> and calculations are fully modular.</p>
+    </section>
+
+    <!-- Section 4 -->
+    <section>
+      <h2>4. Client-Side Field Validations</h2>
+      <p>All forms use the class <code>.validated-form</code>. The Javascript validator automatically runs checks for:</p>
+      <ol>
+        <li>Completion of <code>required</code> inputs.</li>
+        <li>Correct format matching for <code>type="email"</code>.</li>
+        <li>Exact equivalence between password and confirmation values on <code>pages/register.html</code>.</li>
+      </ol>
+      <p>When an input fails validation, its closest <code>.form-group</code> is assigned the class <code>.invalid</code>, revealing custom error bubbles.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 WildNav Course Company. Documentation compiled by lead surveyors.</p>
+  </footer>
+
+</body>
+</html>

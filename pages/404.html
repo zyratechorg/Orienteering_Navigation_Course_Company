@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oops! You have strayed off-trail. Re-align your compass and find your bearings back to our official wilderness navigation directories.">
+  <title>Off Trail (404 Error) | WildNav</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  
+  <!-- FontAwesome Icons for modern aesthetic -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="header-container">
+      <!-- Left: Brand Logo & Name -->
+      <a href="../index.html" class="logo-container">
+        <div class="logo-icon"></div>
+        <span class="logo-text">WildNav</span>
+      </a>
+
+      <!-- Center: Menu -->
+      <nav class="nav-menu-wrapper">
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="home2.html" class="nav-link">Home 2</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          
+          <!-- Mobile Drawer Action Row -->
+          <li class="nav-mobile-actions">
+            <div class="nav-mobile-row">
+              <button class="btn-icon rtl-toggle" aria-label="Toggle RTL">
+                <span class="rtl-text">RTL</span>
+              </button>
+              <button class="btn-icon theme-toggle" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+              </button>
+            </div>
+            <a href="login.html" class="btn-primary" style="width: 100%; text-align: center;">Login</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right Action Panel (Desktop Only) -->
+      <div class="header-actions">
+        <button class="btn-icon rtl-toggle" aria-label="Toggle RTL">
+          <span class="rtl-text">RTL</span>
+        </button>
+        <button class="btn-icon theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="login.html" class="btn-primary">Login</a>
+      </div>
+
+      <!-- Hamburger Menu for Mobile & Tablet -->
+      <button class="hamburger" aria-label="Toggle Mobile Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: LOST IN THE WOODS HERO (Custom 404 layout) -->
+    <section class="error-page" style="background: radial-gradient(circle at center, rgba(217, 78, 31, 0.08), transparent 70%);">
+      <div class="error-container">
+        <div class="error-code"><i class="fa-solid fa-compass" style="animation: compass-spin 8s linear infinite; margin-right: 10px;"></i> 404</div>
+        <h1 style="font-size: 2rem; margin-bottom: 12px; color: var(--color-primary-dark);">Lost in the Woods?</h1>
+        <p style="color: var(--color-text-muted); margin-bottom: 30px; font-size: 1.05rem;">You've strayed off the marked trail. Your GPS signals are weak here. Let's calibrate your compass bearings and get you back to safe basecamp coordinates.</p>
+        <div style="display: flex; gap: 15px; justify-content: center;">
+          <a href="../index.html" class="btn-primary"><i class="fa-solid fa-house"></i> Return Basecamp</a>
+          <a href="contact.html" class="btn-secondary">SOS Helpline</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: MARKED TRAIL INDEX (Re-align cards) -->
+    <section id="marked-trails" style="background-color: var(--color-bg-card); transition: background-color 0.3s; padding: 60px 5%;">
+      <div class="section-header" style="margin-bottom: 40px;">
+        <span class="section-tag">Backcountry Beacons</span>
+        <h2 class="section-title">Re-Align Your Bearings</h2>
+        <p class="section-desc">Click any of our primary landmark directories below to quickly snap back into our verified sitemap lines.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Trail Card 1 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3 class="card-title">Training Academy</h3>
+          <p class="card-desc">Master course difficulty levels and study topographical curricula.</p>
+          <a href="services.html" class="card-link">Enter Academy <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <!-- Trail Card 2 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+          </div>
+          <h3 class="card-title">Navigation Gear Rentals</h3>
+          <p class="card-desc">Rent professional Suunto sighting compasses, altimeters, and topo map cases.</p>
+          <a href="services.html" class="card-link">Gear Registry <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <!-- Trail Card 3 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-passport"></i>
+          </div>
+          <h3 class="card-title">Forest Permit Center</h3>
+          <p class="card-desc">Check USDA Forest permits, Leave No Trace codes, and BLM rules.</p>
+          <a href="about.html" class="card-link">Permit Center <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: COMPASS SOS HELP DESK (Contact support details) -->
+    <section id="sos-support" style="padding: 60px 5%;">
+      <div class="section-header" style="margin-bottom: 40px;">
+        <span class="section-tag">Radio Distress Calling</span>
+        <h2 class="section-title">Emergency Coordination Desk</h2>
+        <p class="section-desc">If you are facing actual trail challenges, utilize our active rescue contacts to coordinate regional assistance.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- SOS Card 1 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper" style="background-color: var(--color-accent-light); color: var(--color-accent)">
+            <i class="fa-solid fa-tower-broadcast"></i>
+          </div>
+          <h3 class="card-title">VHF Ranger Channel</h3>
+          <p class="card-desc">Tune multi-band radios to <strong>VHF Ch 16 (156.8 MHz)</strong> for official US Forest emergency monitoring feeds.</p>
+        </div>
+
+        <!-- SOS Card 2 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper" style="background-color: var(--color-accent-light); color: var(--color-accent)">
+            <i class="fa-solid fa-phone-flip"></i>
+          </div>
+          <h3 class="card-title">Local SAR Dispatch</h3>
+          <p class="card-desc">Call <strong>1-800-WILD-NAV</strong> or municipal search & rescue wardens directly for alpine team deployments.</p>
+        </div>
+
+        <!-- SOS Card 3 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper" style="background-color: var(--color-accent-light); color: var(--color-accent)">
+            <i class="fa-solid fa-satellite"></i>
+          </div>
+          <h3 class="card-title">Garmin inReach SOS</h3>
+          <p class="card-desc">Trigger the physical SOS key on rented satellite devices. Relays exact coordinates to regional SAR agencies.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: 4 TOPICS WITH HOVER LINKS -->
+  <footer>
+    <div class="footer-container">
+      <!-- Footer Brand Column -->
+      <div class="footer-brand">
+        <a href="../index.html" class="logo-container" style="gap:8px;">
+          <div class="logo-icon"></div>
+          <span class="logo-text" style="color:var(--color-white)">WildNav</span>
+        </a>
+        <p class="footer-brand-desc">Equipping outdoor explorers and corporate teams with precision cartographic reading, navigation strategies, and elite gear resources.</p>
+        <div class="footer-socials">
+          <a href="#" class="btn-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="btn-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 1: Navigation Training -->
+      <div>
+        <h4 class="footer-topic-title">Course Difficulty</h4>
+        <ul class="footer-links">
+          <li><a href="services.html" class="footer-link">Beginner Topo Labs</a></li>
+          <li><a href="services.html" class="footer-link">Intermediate Bearings</a></li>
+          <li><a href="services.html" class="footer-link">Advanced Off-Trail Night Nav</a></li>
+          <li><a href="services.html" class="footer-link">Search & Rescue Drill Prep</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Equipment & Rentals -->
+      <div>
+        <h4 class="footer-topic-title">Expedition Gear</h4>
+        <ul class="footer-links">
+          <li><a href="services.html" class="footer-link">Suunto Sighting Compasses</a></li>
+          <li><a href="services.html" class="footer-link">Topographic Calibrated Maps</a></li>
+          <li><a href="services.html" class="footer-link">Garmin Satellite GPS Units</a></li>
+          <li><a href="services.html" class="footer-link">Altimeters & Clinometers</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Permits & Regulation -->
+      <div>
+        <h4 class="footer-topic-title">Access & Ethics</h4>
+        <ul class="footer-links">
+          <li><a href="services.html" class="footer-link">National Forest Permits</a></li>
+          <li><a href="services.html" class="footer-link">Leave No Trace Training</a></li>
+          <li><a href="services.html" class="footer-link">BLM Group Access Rules</a></li>
+          <li><a href="services.html" class="footer-link">Trail Conservation Grants</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Exploration Resources -->
+      <div>
+        <h4 class="footer-topic-title">Support Hub</h4>
+        <ul class="footer-links">
+          <li><a href="blog.html" class="footer-link">Navigation Blog & Tips</a></li>
+          <li><a href="contact.html" class="footer-link">Frequently Asked FAQ</a></li>
+          <li><a href="contact.html" class="footer-link">Contact Compass HQ</a></li>
+          <li><a href="coming-soon.html" class="footer-link">Academy Launches</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom copyrights -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 WildNav Course Company. Built with precision and ethical access. All rights reserved.</p>
+      <p>US Forest Service Outfitter Authorization ID: #775-BLM-2026</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript Injection -->
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

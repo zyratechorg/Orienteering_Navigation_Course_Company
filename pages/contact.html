@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reach out to WildNav Navigation experts. Send course requests, register for orienteering events, or view physical coordinates.">
+  <title>Contact Compass HQ | WildNav</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  
+  <!-- FontAwesome Icons for modern aesthetic -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="header-container">
+      <!-- Left: Brand Logo & Name -->
+      <a href="../index.html" class="logo-container">
+        <div class="logo-icon"></div>
+        <span class="logo-text">WildNav</span>
+      </a>
+
+      <!-- Center: Menu -->
+      <nav class="nav-menu-wrapper">
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="home2.html" class="nav-link">Home 2</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+          
+          <!-- Mobile Drawer Action Row -->
+          <li class="nav-mobile-actions">
+            <div class="nav-mobile-row">
+              <button class="btn-icon rtl-toggle" aria-label="Toggle RTL">
+                <span class="rtl-text">RTL</span>
+              </button>
+              <button class="btn-icon theme-toggle" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+              </button>
+            </div>
+            <a href="login.html" class="btn-primary" style="width: 100%; text-align: center;">Login</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right Action Panel (Desktop Only) -->
+      <div class="header-actions">
+        <button class="btn-icon rtl-toggle" aria-label="Toggle RTL">
+          <span class="rtl-text">RTL</span>
+        </button>
+        <button class="btn-icon theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="login.html" class="btn-primary">Login</a>
+      </div>
+
+      <!-- Hamburger Menu for Mobile & Tablet -->
+      <button class="hamburger" aria-label="Toggle Mobile Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: COMPASS HQ COORDINATES (HQ details - 3 Centered cards) -->
+    <section class="hero-section" style="min-height: auto; padding: 60px 5%;">
+      <div class="section-header" style="margin-bottom: 40px;">
+        <span class="section-tag">Find Us Worldwide</span>
+        <h2 class="section-title">Physical & Digital Coordinates</h2>
+        <p class="section-desc">Have questions regarding rentals, group workshops, or land permits? Reach our command desk via standard channels or drop by our rustic mountain training lodge.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Coordinate Card 1 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-map-pin"></i>
+          </div>
+          <h3 class="card-title">Physical Lodge HQ</h3>
+          <p class="card-desc" style="font-family: var(--font-heading); font-weight: 600; color: var(--color-accent);">44.3121° N, -121.5542° W</p>
+          <p class="card-desc">77 Pine Ridge Trail, Sisters, Oregon, 97759</p>
+        </div>
+
+        <!-- Coordinate Card 2 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-phone-volume"></i>
+          </div>
+          <h3 class="card-title">Expedition Helpline</h3>
+          <p class="card-desc" style="font-family: var(--font-heading); font-weight: 600; color: var(--color-accent);">1-800-WILD-NAV</p>
+          <p class="card-desc">Support available 24/7. Emergency backup frequency: VHF Ch 16.</p>
+        </div>
+
+        <!-- Coordinate Card 3 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <h3 class="card-title">Digital Radio Desk</h3>
+          <p class="card-desc" style="font-family: var(--font-heading); font-weight: 600; color: var(--color-accent);">desk@wildnav.com</p>
+          <p class="card-desc">Our lead cartographers and course designers respond within 12 business hours.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: EXPEDITION BOOKING FORM (Centered validated client form) -->
+    <section id="booking-form" style="background-color: var(--color-bg-card); transition: background-color 0.3s;">
+      <div class="section-header">
+        <span class="section-tag">Lock in Bearings</span>
+        <h2 class="section-title">Request Course Placement</h2>
+        <p class="section-desc">Fill out your preferred course details below. Our reservation wardens will process land permits and gear availability within 12 hours.</p>
+      </div>
+
+      <div class="center-card" style="max-width: 600px; margin: 0 auto; padding: 40px;">
+        <div class="card-icon-wrapper" style="background-color: var(--color-accent); color: var(--color-white)">
+          <i class="fa-solid fa-file-signature"></i>
+        </div>
+        <h3 class="card-title" style="margin-bottom: 20px;">Expedition Request Form</h3>
+
+        <form class="validated-form auth-form" style="width: 100%;">
+          <!-- Name -->
+          <div class="form-group">
+            <label class="form-label" for="book-name" style="color: var(--color-text);">Full Name <span>*</span></label>
+            <input type="text" id="book-name" class="form-input" style="background-color: var(--color-bg); color: var(--color-text); border-color: var(--color-border);" placeholder="Marcus Aurelius" required>
+            <div class="invalid-feedback">Please enter your full name.</div>
+          </div>
+
+          <div class="grid-2" style="width: 100%; gap: 15px; grid-template-columns: 1fr 1fr; margin-bottom: 0;">
+            <!-- Email -->
+            <div class="form-group">
+              <label class="form-label" for="book-email" style="color: var(--color-text);">Email Address <span>*</span></label>
+              <input type="email" id="book-email" class="form-input" style="background-color: var(--color-bg); color: var(--color-text); border-color: var(--color-border);" placeholder="emperor@rome.gov" required>
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+              <label class="form-label" for="book-phone" style="color: var(--color-text);">Phone Number <span>*</span></label>
+              <input type="tel" id="book-phone" class="form-input" style="background-color: var(--color-bg); color: var(--color-text); border-color: var(--color-border);" placeholder="+1 541-555-0199" required>
+              <div class="invalid-feedback">Please enter your phone.</div>
+            </div>
+          </div>
+
+          <div class="grid-2" style="width: 100%; gap: 15px; grid-template-columns: 1fr 1fr; margin-bottom: 0;">
+            <!-- Selected Difficulty -->
+            <div class="form-group">
+              <label class="form-label" for="book-difficulty" style="color: var(--color-text);">Course Difficulty <span>*</span></label>
+              <select id="book-difficulty" class="form-input" style="background-color: var(--color-bg); color: var(--color-text); border-color: var(--color-border);" required>
+                <option value="">-- Choose Syllabus --</option>
+                <option value="beginner">Level 1 - Green Circle</option>
+                <option value="intermediate">Level 2 - Blue Square</option>
+                <option value="advanced">Level 3 - Black Diamond</option>
+                <option value="corporate">Corporate Challenge Program</option>
+              </select>
+              <div class="invalid-feedback">Please select a difficulty level.</div>
+            </div>
+
+            <!-- Group Size -->
+            <div class="form-group">
+              <label class="form-label" for="book-qty" style="color: var(--color-text);">Group Size <span>*</span></label>
+              <input type="number" id="book-qty" class="form-input" style="background-color: var(--color-bg); color: var(--color-text); border-color: var(--color-border);" min="1" max="100" placeholder="e.g. 5 members" required>
+              <div class="invalid-feedback">Please input group size (1-100).</div>
+            </div>
+          </div>
+
+          <!-- Notes -->
+          <div class="form-group">
+            <label class="form-label" for="book-notes" style="color: var(--color-text);">Special Wilderness requests / Medical details</label>
+            <textarea id="book-notes" class="form-input" style="background-color: var(--color-bg); color: var(--color-text); border-color: var(--color-border); height: 100px; resize: none;" placeholder="e.g., Requesting Suunto MC-2 rental compasses, epinephrine auto-injector carried."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; margin-top: 10px;">Submit Request <i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- SECTION 3: FAQ SECTION (Collapsible accordion - 4 questions) -->
+    <section id="faq">
+      <div class="section-header">
+        <span class="section-tag">Backcountry Clarifications</span>
+        <h2 class="section-title">Frequently Asked Wilderness Questions</h2>
+        <p class="section-desc">Before heading off-trail, review standard policy answers compiled by our environmental safety wardens.</p>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px;">
+        <!-- Q1 -->
+        <details class="center-card" style="align-items: flex-start; text-align: left; padding: 25px; cursor: pointer;">
+          <summary style="font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; width: 100%; align-items: center;">
+            <span>What happens if we face lightning storms during an off-trail course?</span>
+            <i class="fa-solid fa-chevron-down" style="color: var(--color-accent)"></i>
+          </summary>
+          <p style="margin-top: 15px; color: var(--color-text-muted); font-size: 0.95rem;">
+            Safety remains paramount. If regional forecasts predict high-risk lightning activity, we postpone advanced high-alpine programs. On intermediate forest programs, guides lead squads down steep peaks to safe valleys, avoiding tall solitary spruces.
+          </p>
+        </details>
+
+        <!-- Q2 -->
+        <details class="center-card" style="align-items: flex-start; text-align: left; padding: 25px; cursor: pointer;">
+          <summary style="font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; width: 100%; align-items: center;">
+            <span>Do we need to buy expensive maps and GPS systems beforehand?</span>
+            <i class="fa-solid fa-chevron-down" style="color: var(--color-accent)"></i>
+          </summary>
+          <p style="margin-top: 15px; color: var(--color-text-muted); font-size: 0.95rem;">
+            No. Our standard packages include custom scale-exact topographic charts pre-calibrated to magnetic North declination. Furthermore, high-integrity sighting compasses and handheld satellite receivers are readily available for rent under our rental catalogs starting at just $5.
+          </p>
+        </details>
+
+        <!-- Q3 -->
+        <details class="center-card" style="align-items: flex-start; text-align: left; padding: 25px; cursor: pointer;">
+          <summary style="font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; width: 100%; align-items: center;">
+            <span>Are we legally covered by USDA Forest and BLM permits?</span>
+            <i class="fa-solid fa-chevron-down" style="color: var(--color-accent)"></i>
+          </summary>
+          <p style="margin-top: 15px; color: var(--color-text-muted); font-size: 0.95rem;">
+            Absolutely. WildNav is a legally authorized, bonded, and certified commercial outfitter with active permits covering specific state park zones, Bureau of Land Management sectors, and national forest systems. This ensures zero trespassing risks or environmental code violation warnings.
+          </p>
+        </details>
+
+        <!-- Q4 -->
+        <details class="center-card" style="align-items: flex-start; text-align: left; padding: 25px; cursor: pointer;">
+          <summary style="font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; width: 100%; align-items: center;">
+            <span>What is the minimum group size for scouts or corporate workshops?</span>
+            <i class="fa-solid fa-chevron-down" style="color: var(--color-accent)"></i>
+          </summary>
+          <p style="margin-top: 15px; color: var(--color-text-muted); font-size: 0.95rem;">
+            Our volume discount rates activate at a minimum of 5 participants. Smaller groups are welcome, but will be billed under our standard Level 1 and Level 2 individual program structures. Corporate custom exercises can scale up to 100 participants per drill sequence.
+          </p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: 4 TOPICS WITH HOVER LINKS -->
+  <footer>
+    <div class="footer-container">
+      <!-- Footer Brand Column -->
+      <div class="footer-brand">
+        <a href="../index.html" class="logo-container" style="gap:8px;">
+          <div class="logo-icon"></div>
+          <span class="logo-text" style="color:var(--color-white)">WildNav</span>
+        </a>
+        <p class="footer-brand-desc">Equipping outdoor explorers and corporate teams with precision cartographic reading, navigation strategies, and elite gear resources.</p>
+        <div class="footer-socials">
+          <a href="#" class="btn-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="btn-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 1: Navigation Training -->
+      <div>
+        <h4 class="footer-topic-title">Course Difficulty</h4>
+        <ul class="footer-links">
+          <li><a href="services.html" class="footer-link">Beginner Topo Labs</a></li>
+          <li><a href="services.html" class="footer-link">Intermediate Bearings</a></li>
+          <li><a href="services.html" class="footer-link">Advanced Off-Trail Night Nav</a></li>
+          <li><a href="services.html" class="footer-link">Search & Rescue Drill Prep</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Equipment & Rentals -->
+      <div>
+        <h4 class="footer-topic-title">Expedition Gear</h4>
+        <ul class="footer-links">
+          <li><a href="services.html" class="footer-link">Suunto Sighting Compasses</a></li>
+          <li><a href="services.html" class="footer-link">Topographic Calibrated Maps</a></li>
+          <li><a href="services.html" class="footer-link">Garmin Satellite GPS Units</a></li>
+          <li><a href="services.html" class="footer-link">Altimeters & Clinometers</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Permits & Regulation -->
+      <div>
+        <h4 class="footer-topic-title">Access & Ethics</h4>
+        <ul class="footer-links">
+          <li><a href="services.html" class="footer-link">National Forest Permits</a></li>
+          <li><a href="services.html" class="footer-link">Leave No Trace Training</a></li>
+          <li><a href="services.html" class="footer-link">BLM Group Access Rules</a></li>
+          <li><a href="services.html" class="footer-link">Trail Conservation Grants</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Exploration Resources -->
+      <div>
+        <h4 class="footer-topic-title">Support Hub</h4>
+        <ul class="footer-links">
+          <li><a href="blog.html" class="footer-link">Navigation Blog & Tips</a></li>
+          <li><a href="contact.html" class="footer-link">Frequently Asked FAQ</a></li>
+          <li><a href="contact.html" class="footer-link">Contact Compass HQ</a></li>
+          <li><a href="coming-soon.html" class="footer-link">Academy Launches</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom copyrights -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 WildNav Course Company. Built with precision and ethical access. All rights reserved.</p>
+      <p>US Forest Service Outfitter Authorization ID: #775-BLM-2026</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript Injection -->
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

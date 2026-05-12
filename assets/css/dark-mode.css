@@ -1,0 +1,76 @@
+/* dark-mode.css - Dark Mode overrides for WildNav Orienteering & Navigation Course Company */
+
+html.dark-mode, body.dark-mode {
+  --color-bg: #0f1e15;            /* Dark Pine Forest Spruce */
+  --color-bg-card: #15261d;       /* Deep Green Card background */
+  --color-text: #e8f0ec;          /* Light Sage White */
+  --color-text-muted: #a3b899;    /* Muted Sage */
+  --color-border: #1f372a;        /* Deep Forest Border */
+  --color-primary-dark: #ffffff;  /* High contrast headings */
+  --color-primary-light: #52b788; /* Lighter vivid forest green */
+  --color-accent-light: #25332b;  /* Warm Dark Moss Green */
+  
+  --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 20px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Specific component overrides */
+html.dark-mode header, body.dark-mode header {
+  background-color: rgba(15, 30, 21, 0.9);
+  border-bottom-color: #1f372a;
+}
+
+html.dark-mode .btn-secondary, body.dark-mode .btn-secondary {
+  border-color: #e8f0ec;
+  color: #e8f0ec;
+}
+
+html.dark-mode .btn-secondary:hover, body.dark-mode .btn-secondary:hover {
+  background-color: #e8f0ec;
+  color: #15261d;
+}
+
+html.dark-mode .btn-icon, body.dark-mode .btn-icon {
+  background-color: #15261d;
+  color: #e8f0ec;
+  border-color: #1f372a;
+}
+
+html.dark-mode .btn-icon:hover, body.dark-mode .btn-icon:hover {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+html.dark-mode .hero-badge-decoration, body.dark-mode .hero-badge-decoration {
+  background-color: #15261d;
+  border-color: #1f372a;
+  color: #e8f0ec;
+}
+
+html.dark-mode .nav-menu, body.dark-mode .nav-menu {
+  @media (max-width: 1023px) {
+    background-color: #15261d;
+    border-top-color: #1f372a;
+  }
+}
+
+html.dark-mode .hamburger-line, body.dark-mode .hamburger-line {
+  background-color: #e8f0ec;
+}
+
+html.dark-mode .error-container, html.dark-mode .coming-soon-container,
+body.dark-mode .error-container, body.dark-mode .coming-soon-container {
+  background-color: #15261d;
+  border-color: #1f372a;
+}
+
+/* Event timer dark adjustments */
+html.dark-mode .event-timer, body.dark-mode .event-timer {
+  background-color: #25332b;
+}
+
+/* Feature border lines */
+html.dark-mode .card-features li, body.dark-mode .card-features li {
+  border-bottom-color: #1f372a;
+}

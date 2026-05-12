@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register your free WildNav member account today to claim free calibrated topo maps and lock-in group training discounts.">
+  <title>Register on WildNav | Join the Explorers</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  
+  <!-- FontAwesome Icons for modern aesthetic -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-page">
+
+  <!-- Elegant Auth Wrapper Card -->
+  <div class="auth-wrapper" style="max-width: 480px; padding: 35px 40px;">
+    <!-- Top Corner Controls (RTL, Theme Toggles as shown in screenshot) -->
+    <div class="auth-controls" style="top: 15px; right: 15px;">
+      <button class="btn-icon rtl-toggle" aria-label="Toggle RTL" style="background-color: #0c1811; border-color: #1f372a; color: #a3b899; font-size: 0.75rem; width: 34px; height: 34px;">
+        <span class="rtl-text">RTL</span>
+      </button>
+      <button class="btn-icon theme-toggle" aria-label="Toggle Theme" style="background-color: #0c1811; border-color: #1f372a; color: #a3b899; width: 34px; height: 34px;">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+
+    <!-- Company Branding Header -->
+    <div class="auth-logo" style="margin-bottom: 16px;">
+      <div class="auth-logo-icon"></div>
+      <span class="auth-logo-text">WildNav</span>
+    </div>
+
+    <h2 class="auth-title" style="font-size: 1.85rem; margin-bottom: 4px;">Join the Explorers</h2>
+    <p class="auth-subtitle" style="margin-bottom: 24px;">Create your free member account today</p>
+
+    <!-- Form with secure validation -->
+    <form class="validated-form auth-form">
+      <!-- Full Name Input -->
+      <div class="form-group">
+        <label class="form-label" for="fullname">Full Name <span>*</span></label>
+        <input type="text" id="fullname" class="form-input" placeholder="e.g., Sarah Connor" required>
+        <div class="invalid-feedback">Full name is required.</div>
+      </div>
+
+      <!-- Email Input -->
+      <div class="form-group">
+        <label class="form-label" for="email">Email Address <span>*</span></label>
+        <input type="email" id="email" class="form-input" placeholder="e.g., sconnor@wilderness.com" required>
+        <div class="invalid-feedback">Please enter a valid email address.</div>
+      </div>
+
+      <!-- Password Input -->
+      <div class="form-group">
+        <label class="form-label" for="password">Password <span>*</span></label>
+        <div class="form-input-wrapper">
+          <input type="password" id="password" class="form-input" placeholder="Create a strong password" required>
+          <button type="button" class="password-toggle" aria-label="Toggle password visibility">
+            <i class="fa-solid fa-eye"></i>
+          </button>
+        </div>
+        <div class="invalid-feedback">Password must be completed.</div>
+      </div>
+
+      <!-- Confirm Password Input -->
+      <div class="form-group">
+        <label class="form-label" for="password-confirm">Confirm Password <span>*</span></label>
+        <div class="form-input-wrapper">
+          <input type="password" id="password-confirm" class="form-input" placeholder="Repeat your password" required>
+          <button type="button" class="password-toggle" aria-label="Toggle password visibility">
+            <i class="fa-solid fa-eye"></i>
+          </button>
+        </div>
+        <div class="invalid-feedback">Passwords must exactly match.</div>
+      </div>
+
+      <!-- Consent Option 1: TOS -->
+      <div class="form-group" style="margin-bottom: 12px;">
+        <label class="checkbox-label" style="align-items: flex-start; text-align: left; font-size: 0.8rem;">
+          <input type="checkbox" id="terms-agree" class="form-input-check" required style="margin-top: 3px;">
+          <span>I agree to the <a href="coming-soon.html" style="color: var(--color-accent); font-weight:600;">Terms of Service</a> and <a href="coming-soon.html" style="color: var(--color-accent); font-weight:600;">Privacy Policy</a> <span>*</span></span>
+        </label>
+        <div class="invalid-feedback" style="margin-top: 5px;">You must agree to the Terms of Service to proceed.</div>
+      </div>
+
+      <!-- Consent Option 2: Marketing -->
+      <div class="form-group" style="margin-bottom: 24px;">
+        <label class="checkbox-label" style="align-items: flex-start; text-align: left; font-size: 0.8rem;">
+          <input type="checkbox" id="marketing-agree" class="form-input-check">
+          <span>Send me map updates, new workshop announcements and exclusive offers</span>
+        </label>
+      </div>
+
+      <!-- Action Create Account Button -->
+      <button type="submit" class="btn-auth">
+        <i class="fa-solid fa-user-plus"></i> Create Account
+      </button>
+
+      <!-- Divider -->
+      <div class="auth-divider" style="margin: 20px 0;">or sign up with</div>
+
+      <!-- Social Logins -->
+      <button type="button" class="btn-social" style="padding: 10px;">
+        <i class="fa-brands fa-google" style="color: #ea4335;"></i> Continue with Google
+      </button>
+      <button type="button" class="btn-social" style="margin-bottom: 0; padding: 10px;">
+        <i class="fa-brands fa-apple"></i> Continue with Apple
+      </button>
+    </form>
+
+    <div class="auth-footer" style="margin-top: 20px;">
+      Already have an account? <a href="login.html">Sign in</a>
+    </div>
+  </div>
+
+  <!-- JavaScript Injection -->
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

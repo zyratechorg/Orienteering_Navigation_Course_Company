@@ -1,0 +1,67 @@
+/* rtl.css - RTL Overrides for WildNav Orienteering & Navigation Course Company */
+
+html[dir="rtl"], body[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] h4, html[dir="rtl"] h5, html[dir="rtl"] h6,
+html[dir="rtl"] p, html[dir="rtl"] span, html[dir="rtl"] li, html[dir="rtl"] label {
+  text-align: right;
+}
+
+/* Ensure centered elements stay centered in RTL */
+html[dir="rtl"] .section-header,
+html[dir="rtl"] .section-header h2,
+html[dir="rtl"] .section-header p,
+html[dir="rtl"] .center-card,
+html[dir="rtl"] .center-card *,
+html[dir="rtl"] .error-container,
+html[dir="rtl"] .coming-soon-container,
+html[dir="rtl"] .auth-wrapper,
+html[dir="rtl"] .countdown-container {
+  text-align: center !important;
+}
+
+/* Hero elements switch */
+html[dir="rtl"] .hero-content {
+  text-align: right;
+}
+
+html[dir="rtl"] .hero-badge-decoration {
+  left: -10px;
+  right: auto;
+}
+
+/* Mobile Nav sliding from right instead of left in RTL */
+@media (max-width: 1023px) {
+  html[dir="rtl"] .nav-menu {
+    left: auto;
+    right: -100%;
+  }
+  
+  html[dir="rtl"] .nav-menu.active {
+    right: 0;
+    left: auto;
+  }
+}
+
+/* Form switch */
+html[dir="rtl"] .form-input-wrapper .password-toggle {
+  left: 15px;
+  right: auto;
+}
+
+html[dir="rtl"] .auth-controls {
+  left: 20px;
+  right: auto;
+}
+
+html[dir="rtl"] .auth-form {
+  text-align: right;
+}
+
+/* Footer slide hover shift */
+html[dir="rtl"] .footer-link:hover {
+  transform: translateX(-4px);
+}

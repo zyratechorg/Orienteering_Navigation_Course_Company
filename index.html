@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master wilderness navigation with WildNav. Expert-led orienteering courses, map & compass training, gear rentals, and public permit guidance.">
+  <title>WildNav | Orienteering & Navigation Course Company</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  
+  <!-- FontAwesome Icons for modern aesthetic -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="header-container">
+      <!-- Left: Brand Logo & Name -->
+      <a href="index.html" class="logo-container">
+        <div class="logo-icon"></div>
+        <span class="logo-text">WildNav</span>
+      </a>
+
+      <!-- Center: Menu (Hidden in 360px/768px, shown in 1024px/1440px) -->
+      <nav class="nav-menu-wrapper">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="pages/home2.html" class="nav-link">Home 2</a></li>
+          <li><a href="pages/about.html" class="nav-link">About Us</a></li>
+          <li><a href="pages/services.html" class="nav-link">Services</a></li>
+          <li><a href="pages/blog.html" class="nav-link">Blog</a></li>
+          <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+          
+          <!-- Mobile Drawer Action Row -->
+          <li class="nav-mobile-actions">
+            <div class="nav-mobile-row">
+              <button class="btn-icon rtl-toggle" aria-label="Toggle RTL">
+                <span class="rtl-text">RTL</span>
+              </button>
+              <button class="btn-icon theme-toggle" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+              </button>
+            </div>
+            <a href="pages/login.html" class="btn-primary" style="width: 100%; text-align: center;">Login</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right Action Panel (Desktop Only) -->
+      <div class="header-actions">
+        <button class="btn-icon rtl-toggle" aria-label="Toggle RTL">
+          <span class="rtl-text">RTL</span>
+        </button>
+        <button class="btn-icon theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="pages/login.html" class="btn-primary">Login</a>
+      </div>
+
+      <!-- Hamburger Menu for Mobile & Tablet -->
+      <button class="hamburger" aria-label="Toggle Mobile Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO SECTION -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="section-tag">Find Your Path</span>
+          <h1 class="hero-title">Master the Art of <span>Wilderness Navigation</span></h1>
+          <p class="hero-desc">Learn to read topographical contours, lock-in precise magnetic bearings, and navigate trackless landscapes with complete confidence. Certified professional coaching for all levels.</p>
+          <div class="hero-buttons">
+            <a href="pages/services.html" class="btn-primary">Explore Courses <i class="fa-solid fa-compass"></i></a>
+            <a href="pages/about.html" class="btn-secondary">Our Story</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1533240332313-0db49b439ad3?auto=format&fit=crop&q=80&w=800" alt="Hiker utilizing magnetic compass in autumn pine valley" class="hero-image">
+          <div class="hero-badge-decoration">
+            <i class="fa-solid fa-circle-check hero-badge-icon"></i>
+            <div>
+              <h4 style="margin:0; font-size: 0.95rem;">USDA Certified</h4>
+              <p style="margin:0; font-size: 0.75rem; color: var(--color-text-muted);">Licensed Land Access Permits</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: COURSE DIFFICULTY LEVELS (Requirement 1) -->
+    <section id="course-difficulty" style="background-color: var(--color-bg-card); transition: background-color 0.3s;">
+      <div class="section-header">
+        <span class="section-tag">Training Curriculum</span>
+        <h2 class="section-title">Course Difficulty Levels</h2>
+        <p class="section-desc">We structure our navigation challenges carefully. Choose a syllabus that matches your outdoor background and stamina.</p>
+      </div>
+      
+      <div class="grid-3">
+        <!-- Card 1 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-tree"></i>
+          </div>
+          <span class="difficulty-badge beginner">Level 1 - Beginner</span>
+          <h3 class="card-title">Green Circle Path</h3>
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&q=80&w=350" alt="Sunlight streaming through tall redwood forest canopy" class="card-image">
+          <p class="card-desc">Designed for day hikers. Master basic map features, contour lines, scale interpretation, and basic orientation using landmark matching.</p>
+          <a href="pages/services.html" class="card-link">Syllabus Details <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-mountain"></i>
+          </div>
+          <span class="difficulty-badge intermediate">Level 2 - Intermediate</span>
+          <h3 class="card-title">Blue Square Bearings</h3>
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=350" alt="Mountain range peaks reflecting over subalpine lake" class="card-image">
+          <p class="card-desc">Unlock trackless exploration. Learn compass parts, taking/following magnetic bearings, declination correction, and standard resection techniques.</p>
+          <a href="pages/services.html" class="card-link">Syllabus Details <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-mountain-sun"></i>
+          </div>
+          <span class="difficulty-badge advanced">Level 3 - Advanced</span>
+          <h3 class="card-title">Black Diamond Off-Trail</h3>
+          <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&q=80&w=350" alt="Rock climber reaching top summit at twilight" class="card-image">
+          <p class="card-desc">Pure wilderness survival. Navigate off-trail at night, through heavy brush, and in alpine storms. Perfect for Search & Rescue training.</p>
+          <a href="pages/services.html" class="card-link">Syllabus Details <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: MAP & COMPASS RENTAL (Requirement 2) -->
+    <section id="gear-rental">
+      <div class="section-header">
+        <span class="section-tag">Tactical Expedition Gear</span>
+        <h2 class="section-title">Navigation Gear & Compass Rental</h2>
+        <p class="section-desc">Don't have professional equipment? No problem. We provide elite, field-certified navigation gear rentals with every course booking.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Rental Card 1 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-map"></i>
+          </div>
+          <h3 class="card-title">Silva Expedition Map Case</h3>
+          <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=350" alt="Topographic details on thick brown outdoor map" class="card-image">
+          <p class="card-desc">Waterproof heavy-duty vinyl topographic maps. Fully calibrated to local national forest coordinates, featuring exact route checkpoints.</p>
+          <div class="rental-price">$5 <span>/ day</span></div>
+          <span class="permit-badge">$10 refundable deposit</span>
+          <a href="pages/services.html" class="btn-secondary" style="margin-top: 15px;">Book Rental</a>
+        </div>
+
+        <!-- Rental Card 2 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-compass"></i>
+          </div>
+          <h3 class="card-title">Suunto MC-2 Compass</h3>
+          <img src="https://images.unsplash.com/photo-1548345680-f5475ea5df84?auto=format&fit=crop&q=80&w=350" alt="Classic silver compass needle pointing to true north" class="card-image">
+          <p class="card-desc">Professional-grade sighting mirror compass. Features built-in declination correction scale, luminous markings, and clinometer for slope angles.</p>
+          <div class="rental-price">$8 <span>/ day</span></div>
+          <span class="permit-badge">$25 refundable deposit</span>
+          <a href="pages/services.html" class="btn-secondary" style="margin-top: 15px;">Book Rental</a>
+        </div>
+
+        <!-- Rental Card 3 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-satellite"></i>
+          </div>
+          <h3 class="card-title">Garmin eTrex Handheld GPS</h3>
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&q=80&w=350" alt="Handheld device displaying GPS tracking coordinates" class="card-image">
+          <p class="card-desc">Back-up satellite receiver loaded with topographical maps. High-sensitivity tracking, durable rugged casing, and long-lasting battery array.</p>
+          <div class="rental-price">$15 <span>/ day</span></div>
+          <span class="permit-badge">$100 refundable deposit</span>
+          <a href="pages/services.html" class="btn-secondary" style="margin-top: 15px;">Book Rental</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INTERACTIVE TIMER & EVENT TIMINGS (Requirement 3) -->
+    <section id="event-timings" style="background-color: var(--color-bg-card); transition: background-color 0.3s;">
+      <div class="section-header">
+        <span class="section-tag">Race Arena</span>
+        <h2 class="section-title">Upcoming Orienteering Events</h2>
+        <p class="section-desc">Put your training to the test in our seasonal wilderness navigation cups. Real-time timing, digital checkpoints, and massive rewards.</p>
+      </div>
+
+      <div class="grid-2">
+        <!-- Event Card 1 -->
+        <div class="center-card" style="padding: 40px;">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-stopwatch"></i>
+          </div>
+          <span class="difficulty-badge intermediate">Spruce Ridge Classic</span>
+          <h3 class="card-title">Wilderness Orienteering Cup</h3>
+          <p class="card-desc">Navigate a 12-checkpoint sequence over 15 kilometers of dense mountain spruce forest. Competitors are equipped with SportIdent timing microchips.</p>
+          
+          <!-- Interactive Timer Clock -->
+          <div class="countdown-timer-live countdown-container" data-target-date="2026-10-15T09:00:00">
+            <div class="countdown-box">
+              <span class="countdown-number days">00</span>
+              <span class="countdown-label">Days</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-number hours">00</span>
+              <span class="countdown-label">Hrs</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-number minutes">00</span>
+              <span class="countdown-label">Min</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-number seconds">00</span>
+              <span class="countdown-label">Sec</span>
+            </div>
+          </div>
+
+          <div class="event-meta">
+            <span><i class="fa-solid fa-calendar-day"></i> Oct 15, 2026</span>
+            <span><i class="fa-solid fa-clock"></i> 09:00 AM CST</span>
+            <span><i class="fa-solid fa-map-location-dot"></i> Spruce Ridge</span>
+          </div>
+          <a href="pages/contact.html" class="btn-primary">Register Entry <i class="fa-solid fa-right-to-bracket"></i></a>
+        </div>
+
+        <!-- Event Card 2 -->
+        <div class="center-card" style="padding: 40px;">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-moon"></i>
+          </div>
+          <span class="difficulty-badge advanced">Midnight Celestial Run</span>
+          <h3 class="card-title">Night-Time Nav Challenge</h3>
+          <p class="card-desc">Test your night orienteering limits. Spot hidden luminous beacons across a trackless high alpine meadow using stars, maps, and compass.</p>
+          
+          <!-- Interactive Timer Clock -->
+          <div class="countdown-timer-live countdown-container" data-target-date="2026-11-20T21:00:00">
+            <div class="countdown-box">
+              <span class="countdown-number days">00</span>
+              <span class="countdown-label">Days</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-number hours">00</span>
+              <span class="countdown-label">Hrs</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-number minutes">00</span>
+              <span class="countdown-label">Min</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-number seconds">00</span>
+              <span class="countdown-label">Sec</span>
+            </div>
+          </div>
+
+          <div class="event-meta">
+            <span><i class="fa-solid fa-calendar-day"></i> Nov 20, 2026</span>
+            <span><i class="fa-solid fa-clock"></i> 09:00 PM CST</span>
+            <span><i class="fa-solid fa-star"></i> Alpine Ridge Meadows</span>
+          </div>
+          <a href="pages/contact.html" class="btn-primary">Register Entry <i class="fa-solid fa-right-to-bracket"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: GROUP WORKSHOP PRICING (Requirement 4) -->
+    <section id="workshop-pricing">
+      <div class="section-header">
+        <span class="section-tag">Cohesive Crew Training</span>
+        <h2 class="section-title">Group Workshop & Corporate Pricing</h2>
+        <p class="section-desc">Unlock team cohesion, build communication, and forge deep reliance through shared backcountry wilderness navigation challenges.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Package 1 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-people-group"></i>
+          </div>
+          <h3 class="card-title">Scout Troop Package</h3>
+          <span class="difficulty-badge beginner">Min 5 members</span>
+          <div class="price-tag">$29 <span>/ member</span></div>
+          <ul class="card-features">
+            <li><i class="fa-solid fa-check"></i> Basic Topo Map calibration</li>
+            <li><i class="fa-solid fa-check"></i> Orienteering compass rental</li>
+            <li><i class="fa-solid fa-check"></i> Scout Merit Badge certified</li>
+            <li><i class="fa-solid fa-xmark" style="color: #ef4444;"></i> Off-Trail navigation guides</li>
+          </ul>
+          <a href="pages/services.html" class="btn-primary">Select Package</a>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="center-card" style="border-color: var(--color-accent); box-shadow: var(--shadow-glow);">
+          <div class="card-icon-wrapper" style="background-color: var(--color-accent); color: var(--color-white);">
+            <i class="fa-solid fa-user-astronaut"></i>
+          </div>
+          <h3 class="card-title">Wilderness Explorer Academy</h3>
+          <span class="difficulty-badge intermediate">Best Value</span>
+          <div class="price-tag">$49 <span>/ member</span></div>
+          <ul class="card-features">
+            <li><i class="fa-solid fa-check"></i> Full declination & bearing labs</li>
+            <li><i class="fa-solid fa-check"></i> Custom high-res printed maps</li>
+            <li><i class="fa-solid fa-check"></i> 1:5 certified guide-to-client ratio</li>
+            <li><i class="fa-solid fa-check"></i> National Forest permit fees included</li>
+          </ul>
+          <a href="pages/services.html" class="btn-primary">Select Package</a>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <h3 class="card-title">Corporate Pathfinder</h3>
+          <span class="difficulty-badge advanced">Corporate Teams</span>
+          <div class="price-tag">$79 <span>/ member</span></div>
+          <ul class="card-features">
+            <li><i class="fa-solid fa-check"></i> Custom rescue simulation races</li>
+            <li><i class="fa-solid fa-check"></i> Elite GPS and Alt-tracking gear</li>
+            <li><i class="fa-solid fa-check"></i> Full-day lunch & shuttle service</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated corporate coordinator</li>
+          </ul>
+          <a href="pages/services.html" class="btn-primary">Select Package</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: PUBLIC LAND ACCESS & PERMITS (Requirement 5) -->
+    <section id="land-permits" style="background-color: var(--color-bg-card); transition: background-color 0.3s;">
+      <div class="section-header">
+        <span class="section-tag">Backcountry Conservation Compliance</span>
+        <h2 class="section-title">Public Land Access & Wilderness Permits</h2>
+        <p class="section-desc">Safety, responsibility, and conservation are at our core. We handle all environmental regulations and public land authorization.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Permit Card 1 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-feather"></i>
+          </div>
+          <h3 class="card-title">Leave No Trace (LNT) Ethics</h3>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&q=80&w=350" alt="Beautiful sunlit mist rising above a wild alpine pine meadow" class="card-image">
+          <p class="card-desc">Every course teaches responsible backcountry movement. Minimize trail erosion, protect alpine subsoils, and prevent wildfire hazards.</p>
+          <span class="permit-badge"><i class="fa-solid fa-shield-heart"></i> LNT Registered</span>
+        </div>
+
+        <!-- Permit Card 2 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-landmark"></i>
+          </div>
+          <h3 class="card-title">National Forest Access Permits</h3>
+          <img src="https://images.unsplash.com/photo-1542224566-6e85f2e6772f?auto=format&fit=crop&q=80&w=350" alt="Snow covered mountains in national forest wilderness" class="card-image">
+          <p class="card-desc">We secure official commercial use permits for BLM lands, USDA forest reserves, and state parks. Learn how to verify state trail access rules.</p>
+          <span class="permit-badge"><i class="fa-solid fa-id-card"></i> Authorized Outfitter</span>
+        </div>
+
+        <!-- Permit Card 3 -->
+        <div class="center-card">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-handshake-angle"></i>
+          </div>
+          <h3 class="card-title">Conservation Partnership</h3>
+          <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&q=80&w=350" alt="Hikers surveying high rocky canyon from edge" class="card-image">
+          <p class="card-desc">10% of all workshop revenues are donated directly to the National Trail Conservation Foundation, keeping trails intact and pristine.</p>
+          <span class="permit-badge"><i class="fa-solid fa-heart"></i> Supporting Trails</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: 4 TOPICS WITH HOVER LINKS -->
+  <footer>
+    <div class="footer-container">
+      <!-- Footer Brand Column -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo-container" style="gap:8px;">
+          <div class="logo-icon"></div>
+          <span class="logo-text" style="color:var(--color-white)">WildNav</span>
+        </a>
+        <p class="footer-brand-desc">Equipping outdoor explorers and corporate teams with precision cartographic reading, navigation strategies, and elite gear resources.</p>
+        <div class="footer-socials">
+          <a href="#" class="btn-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="btn-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 1: Navigation Training -->
+      <div>
+        <h4 class="footer-topic-title">Course Difficulty</h4>
+        <ul class="footer-links">
+          <li><a href="pages/services.html" class="footer-link">Beginner Topo Labs</a></li>
+          <li><a href="pages/services.html" class="footer-link">Intermediate Bearings</a></li>
+          <li><a href="pages/services.html" class="footer-link">Advanced Off-Trail Night Nav</a></li>
+          <li><a href="pages/services.html" class="footer-link">Search & Rescue Drill Prep</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Equipment & Rentals -->
+      <div>
+        <h4 class="footer-topic-title">Expedition Gear</h4>
+        <ul class="footer-links">
+          <li><a href="pages/services.html" class="footer-link">Suunto Sighting Compasses</a></li>
+          <li><a href="pages/services.html" class="footer-link">Topographic Calibrated Maps</a></li>
+          <li><a href="pages/services.html" class="footer-link">Garmin Satellite GPS Units</a></li>
+          <li><a href="pages/services.html" class="footer-link">Altimeters & Clinometers</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Permits & Regulation -->
+      <div>
+        <h4 class="footer-topic-title">Access & Ethics</h4>
+        <ul class="footer-links">
+          <li><a href="pages/services.html" class="footer-link">National Forest Permits</a></li>
+          <li><a href="pages/services.html" class="footer-link">Leave No Trace Training</a></li>
+          <li><a href="pages/services.html" class="footer-link">BLM Group Access Rules</a></li>
+          <li><a href="pages/services.html" class="footer-link">Trail Conservation Grants</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Exploration Resources -->
+      <div>
+        <h4 class="footer-topic-title">Support Hub</h4>
+        <ul class="footer-links">
+          <li><a href="pages/blog.html" class="footer-link">Navigation Blog & Tips</a></li>
+          <li><a href="pages/contact.html" class="footer-link">Frequently Asked FAQ</a></li>
+          <li><a href="pages/contact.html" class="footer-link">Contact Compass HQ</a></li>
+          <li><a href="pages/coming-soon.html" class="footer-link">Academy Launches</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom copyrights -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 WildNav Course Company. Built with precision and ethical access. All rights reserved.</p>
+      <p>US Forest Service Outfitter Authorization ID: #775-BLM-2026</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript Injection -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
