@@ -161,3 +161,19 @@ html.dark-mode .auth-title, body.dark-mode .auth-title {
 html.dark-mode .form-label, body.dark-mode .form-label {
   color: var(--color-white);
 }
+
+/* Alternate light green background dark mode override */
+html.dark-mode .bg-light-green, body.dark-mode .bg-light-green {
+  background-color: var(--color-bg-card) !important;
+}
+
+/* Auth page dark mode background override */
+html.dark-mode .auth-page, body.dark-mode .auth-page {
+  background-color: var(--color-bg) !important;
+}
+
+/* Auth page card (.auth-wrapper) dark mode background override */
+html.dark-mode .auth-wrapper, body.dark-mode .auth-wrapper {
+  background-color: var(--color-bg-card) !important;
+  border-color: var(--color-border) !important;
+}
