@@ -103,14 +103,17 @@ h6 {
 
 h1 {
   font-size: 2.75rem;
+  font-weight: 600;
 }
 
 h2 {
   font-size: 2.25rem;
+  font-weight: 500;
 }
 
 h3 {
   font-size: 1.75rem;
+  font-weight: 400;
 }
 
 h4 {
@@ -361,6 +364,7 @@ section {
   border: 1px solid var(--color-border);
   box-shadow: var(--shadow-sm);
   transition: var(--transition);
+  min-width: 0;
 }
 
 .center-card:hover {
@@ -395,7 +399,7 @@ section {
 
 .hero-title {
   font-size: 3.5rem;
-  font-weight: 500;
+  font-weight: 600;
   margin-bottom: var(--spacing-sm);
   line-height: 1.15;
 }
@@ -1329,6 +1333,14 @@ footer {
     padding-right: 0;
   }
 
+  .center-card {
+    padding: 20px !important;
+  }
+
+  .card-features {
+    width: 100% !important;
+  }
+
   /* Elite Pathfinder Rankings mobile alignment */
   .card-features li[style*="display: flex"] {
     display: flex !important;
@@ -1454,13 +1466,14 @@ footer {
   border-bottom: 1px dashed var(--color-border);
   display: flex;
   justify-content: flex-start;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
 }
 
 .points-list li i {
   color: var(--color-primary-light);
   flex-shrink: 0;
+  margin-top: 4px;
 }
 
 .points-list li i.fa-xmark {
@@ -1521,12 +1534,6 @@ footer {
   gap: var(--spacing-lg);
   max-width: 1200px;
   margin: 0 auto;
-}
-
-@media (max-width: 991px) {
-  .split-editorial-container {
-    grid-template-columns: 1fr;
-  }
 }
 
 .featured-gear-card {
@@ -1600,6 +1607,44 @@ footer {
   justify-content: center;
   align-items: center;
   text-align: center;
+}
+
+.gear-action-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: auto;
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .gear-action-row {
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+  
+  .gear-action-row .btn-secondary {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 991px) {
+  .split-editorial-container {
+    grid-template-columns: 1fr;
+  }
+  .gear-rows-container {
+    height: auto;
+  }
+  .gear-horizontal-row {
+    flex: none;
+    height: auto;
+  }
 }
 
 /* Event Premium Timer layouts */
